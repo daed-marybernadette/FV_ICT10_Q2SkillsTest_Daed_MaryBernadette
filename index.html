@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Skills Test</title>
+        <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+        <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+        </head>
+        <style>
+            body{
+                font-family: Arial, sans-serif;
+                background-color: #f6bfd3;
+                margin: 0;
+                padding: 20px;
+            }
+            .container1 {
+                text-align: center;
+                margin: 40px auto 0 auto;
+                max-width: 500px;
+                background: #f2cedd;
+                border-radius: 16px;
+                box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+                padding: 36px 28px 24px 28px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+        </style>
+
+    <div class="container1">       
+    <h1>School Club Information</h1><br><br>
+
+        <label>Choose a club:</label><br><br>
+    <select class="form-select" onchange="club_info(event)"> 
+        <option value= "" disabled selected>Choose a club:</option>
+        <option value= "Science_Club">Science Club</option>
+        <option value= "Volleyball_Club">Volleyball Club</option>
+        <option value= "Basketball_Club">Basketball Club</option>
+        <option value= "SocialScience_Club">Social Science Club</option>
+        <option value= "Glee_Club">Glee Club</option>
+        <option value= "Math_Club">Math Club</option>
+        </select><br><br>
+    <button py-click="club_info">See Club Info</button>
+
+                    <script type="py" src="main.py">
+                    </script>
